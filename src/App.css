@@ -1,0 +1,21 @@
+
+
+ul li{
+  list-style: none ;
+  text-decoration: none;
+  display: inline;
+  margin: 10px;
+  font-size: 1.5rem;
+  
+}
+.Gform{
+  @apply flex flex-col justify-center items-center;
+}
+
+.gform {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
